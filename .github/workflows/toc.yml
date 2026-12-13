@@ -2,8 +2,6 @@ name: Update TOC Interface version(s)
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: 0 9 * * 3 # Every Wednesday 09:00 (UTC) - 11:00/12:00 (EET/EEST)
 
 jobs:
   run:
@@ -24,10 +22,9 @@ jobs:
       - name: Create pull request
         uses: peter-evans/create-pull-request@v8
         with:
-          title: "Automated: Update TOC Interface version"
+          title: "Update TOC Interface version"
           body: "Automated update of the Interface version(s) in the TOC file to match the latest game client release(s).
 
           No manual review of logic is required, only verification that everything remains intact."
-          commit-message: Update TOC Interface version
           branch: interface-version
           delete-branch: true
