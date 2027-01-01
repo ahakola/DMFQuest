@@ -17,5 +17,6 @@ externals:
         tag: latest
 
 ignore:
+    - LibStub/tests
     - LICENSE.md
     - README.md
